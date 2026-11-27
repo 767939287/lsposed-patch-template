@@ -1,0 +1,17 @@
+LSPosed Patch Template
+Copyright (C) 2026 contributors
+
+Licensed under the GNU General Public License v3.0.
+
+Credits
+-------
+
+NexAlloy (https://github.com/NexAlloy/NexAlloy), GPL-3.0
+  The libxposed module layout (META-INF/xposed registration) and the
+  "resolve then hook" architecture are derived from this project.
+
+libxposed (https://github.com/libxposed)
+  Module API used for registration and lifecycle callbacks.
+
+DexKit (https://github.com/LuckyPray/DexKit), LGPL-3.0
+  Optional runtime dex parsing library, included as a Maven dependency.
